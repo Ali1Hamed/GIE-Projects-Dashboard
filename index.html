@@ -965,7 +965,7 @@ function switchTab(id) {
     ['fanni','iot','deeptech'].forEach(name => {
         if (id === name) {
             const iframe = document.getElementById('iframe-' + name);
-            if (iframe && !iframe.src && iframe.dataset.src) {
+            if (iframe && !iframe.getAttribute('src') && iframe.dataset.src) {
                 iframe.src = iframe.dataset.src;
             }
         }
