@@ -398,7 +398,7 @@
     <div class="tabs-wrapper">
         <div class="tabs-bar">
             <button class="tab-btn active" id="tab-overview" onclick="switchTab('overview')">
-                <i class="fas fa-th-large"></i> نظرة عامة
+                <i class="fas fa-th-large"></i> Overview
             </button>
             <button class="tab-btn" id="tab-fanni" onclick="switchTab('fanni')">
                 <i class="fas fa-rocket"></i> فني مبتكر
@@ -413,208 +413,66 @@
     </div>
 
     <!-- ===================== TAB: OVERVIEW ===================== -->
-    <div class="tab-content active" id="content-overview">
+    <div class="tab-content active" id="content-overview" dir="ltr">
 
-        <!-- Strategic KPIs -->
+        <!-- Aggregated Project Performance -->
         <div class="sec-header">
-            <h2>&#127919; الأهداف الاستراتيجية الكلية</h2>
-            <span class="sec-pill">Strategy Jan 2025</span>
+            <h2>📊 Aggregated Project Performance</h2>
+            <span class="sec-pill">3 Active Projects</span>
         </div>
 
-        <div class="kpi-row kpi-row-5">
+        <div class="kpi-row kpi-row-4">
+            <!-- Total Registrations Card -->
             <div class="kpi-card c-success">
                 <div class="kpi-top">
-                    <div class="kpi-ico green"><i class="fas fa-users"></i></div>
-                    <span class="status-pip pip-green">نشط</span>
+                    <div class="kpi-ico green"><i class="fas fa-user-plus"></i></div>
+                    <span class="status-pip pip-green">Active</span>
                 </div>
-                <div class="kpi-val" id="kv-total">0</div>
-                <div class="kpi-lbl">إجمالي المسجلين — المشاريع الثلاثة</div>
+                    <div class="kpi-val" id="agg-reg">15756</div>
+                <div class="kpi-lbl">Total Registrations</div>
                 <div class="bar-section">
-                    <div class="bar-row"><span>تقدم نحو الهدف السنوي</span><span id="kv-total-pct">—</span></div>
-                    <div class="bar-track"><div class="bar-fill g-success" id="bar-total" style="width:0%"></div></div>
+                    <div class="bar-row"><span>Target: 52,500</span><span id="agg-reg-pct">—</span></div>
+                    <div class="bar-track"><div class="bar-fill g-success" id="bar-agg-reg" style="width:0%"></div></div>
                 </div>
             </div>
-            <div class="kpi-card">
+            <!-- Total Teams / Qualifiers Card -->
+            <div class="kpi-card c-accent">
                 <div class="kpi-top">
-                    <div class="kpi-ico blue"><i class="fas fa-trophy"></i></div>
-                    <span class="status-pip pip-blue">3 / 5</span>
+                    <div class="kpi-ico cyan"><i class="fas fa-users-cog"></i></div>
+                    <span class="status-pip pip-blue">Active</span>
                 </div>
-                <div class="kpi-val">3</div>
-                <div class="kpi-lbl">برامج / مشاريع نشطة</div>
+                    <div class="kpi-val" id="agg-teams">5648</div>
+                <div class="kpi-lbl">Qualified Projects &amp; Teams</div>
                 <div class="bar-section">
-                    <div class="bar-row"><span>الهدف السنوي</span><span>5 برامج</span></div>
-                    <div class="bar-track"><div class="bar-fill" style="width:60%"></div></div>
+                    <div class="bar-row"><span>Fanni + IoT + Deep Tech</span><span>422 Teams</span></div>
+                    <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
                 </div>
             </div>
+            <!-- Total Institutions Card -->
             <div class="kpi-card c-warning">
                 <div class="kpi-top">
-                    <div class="kpi-ico yellow"><i class="fas fa-lightbulb"></i></div>
-                    <span class="status-pip pip-yellow">جارٍ</span>
+                    <div class="kpi-ico yellow"><i class="fas fa-school"></i></div>
+                    <span class="status-pip pip-yellow">Active</span>
                 </div>
-                <div class="kpi-val">50</div>
-                <div class="kpi-lbl">هدف حضانة الشركات الناشئة</div>
+                    <div class="kpi-val" id="agg-sch">670</div>
+                <div class="kpi-lbl">Participating Institutions</div>
                 <div class="bar-section">
-                    <div class="bar-row"><span>في 3 سنوات</span><span>~30%</span></div>
-                    <div class="bar-track"><div class="bar-fill g-warning" style="width:30%"></div></div>
+                    <div class="bar-row"><span>Schools &amp; Universities</span><span>257 Sites</span></div>
+                    <div class="bar-track"><div class="bar-fill g-warning" style="width:100%"></div></div>
                 </div>
             </div>
+            <!-- Total Govs Card -->
             <div class="kpi-card c-purple">
                 <div class="kpi-top">
-                    <div class="kpi-ico purple"><i class="fas fa-handshake"></i></div>
-                    <span class="status-pip pip-purple">جارٍ</span>
+                    <div class="kpi-ico purple"><i class="fas fa-map-marked-alt"></i></div>
+                    <span class="status-pip pip-purple">National</span>
                 </div>
-                <div class="kpi-val">35</div>
-                <div class="kpi-lbl">شراكات مستهدفة خلال 3 سنوات</div>
+                <div class="kpi-val" id="agg-gov">0</div>
+                <div class="kpi-lbl">Governorates Reached</div>
                 <div class="bar-section">
-                    <div class="bar-row"><span>حكومية + أكاديمية + صناعية</span><span>5+15+15</span></div>
-                    <div class="bar-track"><div class="bar-fill g-purple" style="width:28%"></div></div>
+                    <div class="bar-row"><span>Coverage</span><span>100% (27/27)</span></div>
+                    <div class="bar-track"><div class="bar-fill g-purple" style="width:100%"></div></div>
                 </div>
-            </div>
-            <div class="kpi-card">
-                <div class="kpi-top">
-                    <div class="kpi-ico cyan"><i class="fas fa-dollar-sign"></i></div>
-                    <span class="status-pip pip-yellow">مستهدف</span>
-                </div>
-                <div class="kpi-val">$5M</div>
-                <div class="kpi-lbl">هدف تمويل الشركات الناشئة</div>
-                <div class="bar-section">
-                    <div class="bar-row"><span>بنهاية السنة الثالثة</span><span>+20% نمو</span></div>
-                    <div class="bar-track"><div class="bar-fill" style="width:15%"></div></div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Project Cards -->
-        <div class="sec-header">
-            <h2>&#128202; المشاريع النشطة — هدف vs فعلي</h2>
-            <span class="sec-pill">3 مشاريع</span>
-        </div>
-
-        <div class="projects-row">
-            <!-- Fanni Mobtaker -->
-            <div class="proj-card p-fanni" onclick="switchTab('fanni')">
-                <div class="proj-head">
-                    <div class="proj-avatar">&#128640;</div>
-                    <div>
-                        <div class="proj-name">فني مبتكر</div>
-                        <div class="proj-sub">Fanni Mobtaker | مسابقة الابتكار التقني</div>
-                    </div>
-                </div>
-                <div class="proj-stats">
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--primary)" id="fm-reg">—</div>
-                        <div class="pstat-lbl">المسجلون</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--success)" id="fm-qual">—</div>
-                        <div class="pstat-lbl">المؤهلون</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--warning)" id="fm-sch">—</div>
-                        <div class="pstat-lbl">المدارس</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--purple)" id="fm-gov">—</div>
-                        <div class="pstat-lbl">المحافظات</div>
-                    </div>
-                </div>
-                <div class="proj-completion">
-                    <div class="pcompl-row">
-                        <span class="pcompl-lbl">التقدم نحو الهدف</span>
-                        <span class="pcompl-pct" id="fm-pct" style="color:var(--primary)">—</span>
-                    </div>
-                    <div class="bar-track">
-                        <div class="bar-fill" id="fm-bar" style="width:0%; background: linear-gradient(90deg,#00A9E0,#005696);"></div>
-                    </div>
-                </div>
-                <a href="https://ali1hamed.github.io/Fanni-Mobtaker/" target="_blank"
-                   class="proj-btn" onclick="event.stopPropagation()">
-                    <i class="fas fa-external-link-alt"></i> عرض الداشبورد الكامل
-                </a>
-            </div>
-
-            <!-- IoT AI -->
-            <div class="proj-card p-iot" onclick="switchTab('iot')">
-                <div class="proj-head">
-                    <div class="proj-avatar">&#129302;</div>
-                    <div>
-                        <div class="proj-name">AI &amp; IoT Challenge 2025</div>
-                        <div class="proj-sub">تحدي الذكاء الاصطناعي وإنترنت الأشياء</div>
-                    </div>
-                </div>
-                <div class="proj-stats">
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:#0ea5e9" id="iot-reg">—</div>
-                        <div class="pstat-lbl">المسجلون</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--success)" id="iot-teams">—</div>
-                        <div class="pstat-lbl">الفرق</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--warning)" id="iot-sch">—</div>
-                        <div class="pstat-lbl">المدارس</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:#6366f1" id="iot-gov">—</div>
-                        <div class="pstat-lbl">المحافظات</div>
-                    </div>
-                </div>
-                <div class="proj-completion">
-                    <div class="pcompl-row">
-                        <span class="pcompl-lbl">التقدم نحو الهدف</span>
-                        <span class="pcompl-pct" id="iot-pct" style="color:#0ea5e9">—</span>
-                    </div>
-                    <div class="bar-track">
-                        <div class="bar-fill" id="iot-bar" style="width:0%; background: linear-gradient(90deg,#0ea5e9,#6366f1);"></div>
-                    </div>
-                </div>
-                <a href="https://ali1hamed.github.io/iot-ai-dashboard/" target="_blank"
-                   class="proj-btn" onclick="event.stopPropagation()" style="color:#0ea5e9;border-color:rgba(14,165,233,.25);background:rgba(14,165,233,.09);">
-                    <i class="fas fa-external-link-alt"></i> عرض الداشبورد الكامل
-                </a>
-            </div>
-
-            <!-- Egypt Deep Tech -->
-            <div class="proj-card p-deeptech" onclick="switchTab('deeptech')">
-                <div class="proj-head">
-                    <div class="proj-avatar">&#128300;</div>
-                    <div>
-                        <div class="proj-name">Egypt Deep Tech Challenge 2026</div>
-                        <div class="proj-sub">تحدي التكنولوجيا العميقة</div>
-                    </div>
-                </div>
-                <div class="proj-stats">
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--purple)" id="dt-reg">—</div>
-                        <div class="pstat-lbl">المسجلون</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--success)" id="dt-qual">—</div>
-                        <div class="pstat-lbl">المؤهلون</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--accent)" id="dt-sch">—</div>
-                        <div class="pstat-lbl">المؤسسات</div>
-                    </div>
-                    <div class="pstat">
-                        <div class="pstat-val" style="color:var(--warning)" id="dt-gov">—</div>
-                        <div class="pstat-lbl">المحافظات</div>
-                    </div>
-                </div>
-                <div class="proj-completion">
-                    <div class="pcompl-row">
-                        <span class="pcompl-lbl">التقدم نحو الهدف</span>
-                        <span class="pcompl-pct" id="dt-pct" style="color:var(--purple)">—</span>
-                    </div>
-                    <div class="bar-track">
-                        <div class="bar-fill" id="dt-bar" style="width:0%; background: linear-gradient(90deg,#8b5cf6,#22d3ee);"></div>
-                    </div>
-                </div>
-                <a href="https://ali1hamed.github.io/Egypt-Deep-Tech-Challenge/" target="_blank"
-                   class="proj-btn" onclick="event.stopPropagation()" style="color:var(--purple);border-color:rgba(139,92,246,.25);background:rgba(139,92,246,.09);">
-                    <i class="fas fa-external-link-alt"></i> عرض الداشبورد الكامل
-                </a>
             </div>
         </div>
 
@@ -623,95 +481,26 @@
             <div class="chart-card">
                 <div class="cc-header">
                     <div>
-                        <div class="cc-title">&#128202; المسجلون الفعليون vs الهدف — المشاريع الثلاثة</div>
-                        <div class="cc-sub">مقارنة أعداد التسجيلات بالأهداف المحددة لكل مشروع</div>
+                        <div class="cc-title">👫 Gender Distribution — All Projects</div>
+                        <div class="cc-sub">Overall gender split across Fanni Mobtaker, IoT AI, and Deep Tech</div>
                     </div>
-                    <span class="cc-badge blue">2025</span>
+                    <span class="cc-badge blue">Ratio</span>
                 </div>
                 <div class="chart-wrap" style="height:250px">
-                    <canvas id="barChart"></canvas>
+                    <canvas id="genderChart"></canvas>
                 </div>
             </div>
             <div class="chart-card">
                 <div class="cc-header">
                     <div>
-                        <div class="cc-title">&#127919; توزيع التسجيلات بين المشاريع</div>
-                        <div class="cc-sub">نسبة كل مشروع من إجمالي المسجلين</div>
+                        <div class="cc-title">🎯 Registration Distribution by Project</div>
+                        <div class="cc-sub">Percentage share of total registrations for each project</div>
                     </div>
                     <span class="cc-badge green">%</span>
                 </div>
                 <div class="chart-wrap" style="height:250px">
                     <canvas id="doughnutChart"></canvas>
                 </div>
-            </div>
-        </div>
-
-        <!-- Completion comparison -->
-        <div class="sec-header">
-            <h2>&#128290; نسبة الاكتمال والمقارنة التفصيلية</h2>
-            <span class="sec-pill">مقارنة</span>
-        </div>
-
-        <div class="comparison-grid">
-            <div class="comp-card">
-                <div class="comp-card-title"><span style="background:linear-gradient(135deg,#00A9E0,#005696);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">&#128640; فني مبتكر</span></div>
-                <div class="comp-item"><span class="comp-label">المسجلون</span><span class="comp-val" id="cmp-fm-reg">—</span></div>
-                <div class="comp-item"><span class="comp-label">الهدف</span><span class="comp-val">40,000</span></div>
-                <div class="comp-divider"></div>
-                <div class="comp-item"><span class="comp-label">نسبة الإكمال</span><span class="comp-val" id="cmp-fm-pct">—</span></div>
-                <div class="comp-item"><span class="comp-label">المحافظات المشاركة</span><span class="comp-val" id="cmp-fm-gov">27</span></div>
-                <div class="comp-item"><span class="comp-label">ساعات إرشاد</span><span class="comp-val">+1,000</span></div>
-            </div>
-            <div class="comp-card">
-                <div class="comp-card-title"><span style="background:linear-gradient(135deg,#0ea5e9,#6366f1);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">&#129302; AI &amp; IoT Challenge</span></div>
-                <div class="comp-item"><span class="comp-label">المسجلون</span><span class="comp-val" id="cmp-iot-reg">—</span></div>
-                <div class="comp-item"><span class="comp-label">الهدف</span><span class="comp-val">1,500</span></div>
-                <div class="comp-divider"></div>
-                <div class="comp-item"><span class="comp-label">نسبة الإكمال</span><span class="comp-val" id="cmp-iot-pct">—</span></div>
-                <div class="comp-item"><span class="comp-label">المسارات</span><span class="comp-val">متعدد</span></div>
-                <div class="comp-item"><span class="comp-label">الفرق</span><span class="comp-val" id="cmp-iot-teams">—</span></div>
-            </div>
-            <div class="comp-card">
-                <div class="comp-card-title"><span style="background:linear-gradient(135deg,#8b5cf6,#22d3ee);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text">&#128300; Egypt Deep Tech</span></div>
-                <div class="comp-item"><span class="comp-label">المسجلون</span><span class="comp-val" id="cmp-dt-reg">—</span></div>
-                <div class="comp-item"><span class="comp-label">الهدف</span><span class="comp-val">1,000</span></div>
-                <div class="comp-divider"></div>
-                <div class="comp-item"><span class="comp-label">نسبة الإكمال</span><span class="comp-val" id="cmp-dt-pct">—</span></div>
-                <div class="comp-item"><span class="comp-label">المسارات</span><span class="comp-val">GP + STEM</span></div>
-                <div class="comp-item"><span class="comp-label">المؤسسات</span><span class="comp-val" id="cmp-dt-sch">—</span></div>
-            </div>
-        </div>
-
-        <!-- Strategy table -->
-        <div class="sec-header">
-            <h2>&#128203; جدول الأهداف الاستراتيجية</h2>
-            <span class="sec-pill">GIE Strategy Jan 2025</span>
-        </div>
-        <div class="chart-card">
-            <div class="tbl-wrap">
-                <table class="gie-tbl">
-                    <thead>
-                        <tr>
-                            <th>الهدف الاستراتيجي</th>
-                            <th>مؤشر الأداء (KPI)</th>
-                            <th>الهدف</th>
-                            <th>الإطار الزمني</th>
-                            <th>الحالة</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>تمكين المبتكرين وبناء القدرات</td><td>عدد المبتكرين المُدرَّبين</td><td>2,000 مبتكر / سنة</td><td>سنوي</td><td><span class="tpip on">&#9899; جارٍ</span></td></tr>
-                        <tr><td>برامج الابتكار متعددة الأطراف</td><td>عدد البرامج السنوية</td><td>5 برامج / سنة</td><td>سنوي</td><td><span class="tpip on">&#9899; 3 / 5</span></td></tr>
-                        <tr><td>بناء منظومات ابتكار مستدامة</td><td>شراكات حكومية + أكاديمية + صناعية</td><td>5 + 15 + 15 = 35 شراكة</td><td>3 سنوات</td><td><span class="tpip prog">&#9899; جارٍ</span></td></tr>
-                        <tr><td>دعم الشركات الناشئة Deep Tech</td><td>حضانة وتسريع الشركات الناشئة</td><td>50 شركة ناشئة</td><td>3 سنوات</td><td><span class="tpip prog">&#9899; جارٍ</span></td></tr>
-                        <tr><td>معدل نجاة الشركات الناشئة</td><td>البقاء بعد سنتين</td><td>50% معدل نجاة</td><td>3 سنوات</td><td><span class="tpip plan">&#9899; مخطط</span></td></tr>
-                        <tr><td>تمويل الشركات الناشئة</td><td>إجمالي التمويل المُجمَّع</td><td>$5 مليون دولار</td><td>3 سنوات</td><td><span class="tpip plan">&#9899; مخطط</span></td></tr>
-                        <tr><td>الاستدامة المالية لـ GIE</td><td>نمو الإيرادات السنوي</td><td>أكثر من 20% نمو / سنة</td><td>سنوي</td><td><span class="tpip prog">&#9899; جارٍ</span></td></tr>
-                        <tr><td>تعزيز مكانة GIE</td><td>فوز بعطاءات حكومية</td><td>3 عطاءات / سنة</td><td>سنوي</td><td><span class="tpip prog">&#9899; جارٍ</span></td></tr>
-                        <tr><td>استشارات شركات ومؤسسات دولية</td><td>صفقات استشارية مع الشركات</td><td>3 صفقات / سنة</td><td>سنوي</td><td><span class="tpip prog">&#9899; جارٍ</span></td></tr>
-                        <tr><td>رضا العملاء</td><td>نسبة رضا العملاء</td><td>90% أو أعلى</td><td>سنوي</td><td><span class="tpip plan">&#9899; مستهدف</span></td></tr>
-                    </tbody>
-                </table>
             </div>
         </div>
     </div>
@@ -766,26 +555,26 @@
 // ============================================================
 const DATA = {
     fanni: {
-        registrations: 40000,
-        qualified: 100,
-        schools: 150,
-        govs: 27,
+        registrations: 11011,
+        qualified: 4253, // total teams
+        schools: 323,
+        govs: 24,
         target: 50000,
         mentorHours: 1000,
         label: 'فني مبتكر'
     },
     iot: {
-        registrations: 863,
-        teams: 194,
-        schools: 62,
+        registrations: 3426, // total members
+        teams: 1118,
+        schools: 240,
         govs: 11,
         target: 1500,
         label: 'AI & IoT Challenge'
     },
     deeptech: {
-        registrations: 542,
-        qualified: 128,
-        schools: 45,
+        registrations: 1319, // total members
+        qualified: 277, // total teams
+        schools: 107, // total institutions
         govs: 9,
         target: 1000,
         label: 'Egypt Deep Tech'
@@ -803,7 +592,7 @@ function animCount(el, from, to, ms) {
     function step(t) {
         const p = Math.min((t - t0) / ms, 1);
         const v = Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3)));
-        el.textContent = v.toLocaleString('ar-EG');
+        el.textContent = v.toLocaleString('en-US');
         if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -822,7 +611,7 @@ function pct(val, target) { return Math.round((val / target) * 100); }
 function initUI() {
     // Date
     document.getElementById('currentDate').textContent =
-        new Date().toLocaleDateString('ar-EG', { year:'numeric', month:'long', day:'numeric' });
+        new Date().toLocaleDateString('ar-EG-u-nu-latn', { year:'numeric', month:'long', day:'numeric' });
 
     const fm = DATA.fanni, iot = DATA.iot, dt = DATA.deeptech;
     const total = fm.registrations + iot.registrations + dt.registrations;
@@ -833,45 +622,20 @@ function initUI() {
     document.getElementById('kv-total-pct').textContent = totalPct + '%';
     setBar('bar-total', totalPct, 300);
 
-    // --- Fanni Mobtaker ---
-    animCount(document.getElementById('fm-reg'), 0, fm.registrations, 1200);
-    animCount(document.getElementById('fm-qual'), 0, fm.qualified, 1200);
-    animCount(document.getElementById('fm-sch'), 0, fm.schools, 1200);
-    animCount(document.getElementById('fm-gov'), 0, fm.govs, 1200);
-    const fmPct = pct(fm.registrations, fm.target);
-    document.getElementById('fm-pct').textContent = fmPct + '%';
-    setBar('fm-bar', fmPct, 400);
+    // --- Aggregated Project Performance ---
+    const totalTarget = fm.target + iot.target + dt.target;
+    const totalTeams = fm.qualified + iot.teams + dt.qualified;
+    const totalSchools = fm.schools + iot.schools + dt.schools;
+    const totalGovs = Math.max(fm.govs, iot.govs, dt.govs);
 
-    // comparison
-    document.getElementById('cmp-fm-reg').textContent = fm.registrations.toLocaleString('ar-EG');
-    document.getElementById('cmp-fm-pct').textContent = fmPct + '%';
-    document.getElementById('cmp-fm-gov').textContent = fm.govs;
+    animCount(document.getElementById('agg-reg'), 0, total, 1200);
+    const aggRegPct = pct(total, totalTarget);
+    document.getElementById('agg-reg-pct').textContent = aggRegPct + '%';
+    setBar('bar-agg-reg', aggRegPct, 400);
 
-    // --- IoT ---
-    animCount(document.getElementById('iot-reg'), 0, iot.registrations, 1200);
-    animCount(document.getElementById('iot-teams'), 0, iot.teams, 1200);
-    animCount(document.getElementById('iot-sch'), 0, iot.schools, 1200);
-    animCount(document.getElementById('iot-gov'), 0, iot.govs, 1200);
-    const iotPct = pct(iot.registrations, iot.target);
-    document.getElementById('iot-pct').textContent = iotPct + '%';
-    setBar('iot-bar', iotPct, 400);
-
-    document.getElementById('cmp-iot-reg').textContent = iot.registrations.toLocaleString('ar-EG');
-    document.getElementById('cmp-iot-pct').textContent = iotPct + '%';
-    document.getElementById('cmp-iot-teams').textContent = iot.teams;
-
-    // --- Deep Tech ---
-    animCount(document.getElementById('dt-reg'), 0, dt.registrations, 1200);
-    animCount(document.getElementById('dt-qual'), 0, dt.qualified, 1200);
-    animCount(document.getElementById('dt-sch'), 0, dt.schools, 1200);
-    animCount(document.getElementById('dt-gov'), 0, dt.govs, 1200);
-    const dtPct = pct(dt.registrations, dt.target);
-    document.getElementById('dt-pct').textContent = dtPct + '%';
-    setBar('dt-bar', dtPct, 400);
-
-    document.getElementById('cmp-dt-reg').textContent = dt.registrations.toLocaleString('ar-EG');
-    document.getElementById('cmp-dt-pct').textContent = dtPct + '%';
-    document.getElementById('cmp-dt-sch').textContent = dt.schools;
+    animCount(document.getElementById('agg-teams'), 0, totalTeams, 1200);
+    animCount(document.getElementById('agg-sch'), 0, totalSchools, 1200);
+    animCount(document.getElementById('agg-gov'), 0, totalGovs, 1200);
 }
 
 // ============================================================
@@ -879,46 +643,44 @@ function initUI() {
 // ============================================================
 function initCharts() {
     const fm = DATA.fanni, iot = DATA.iot, dt = DATA.deeptech;
-    const labels = ['فني مبتكر', 'AI & IoT Challenge', 'Egypt Deep Tech'];
+    const labels = ['Fanni Mobtaker', 'AI & IoT Challenge', 'Egypt Deep Tech'];
 
-    // --- Bar Chart: Actual vs Target ---
-    const barCtx = document.getElementById('barChart').getContext('2d');
-    new Chart(barCtx, {
+    // --- Gender Chart ---
+    const genderCtx = document.getElementById('genderChart').getContext('2d');
+    const totalMale = 4962 + 2124 + 855; // Fanni (4962) + IoT (3426 * 0.62 = 2124) + Deep Tech (855)
+    const totalFemale = 6049 + 1302 + 464; // Fanni (6049) + IoT (3426 * 0.38 = 1302) + Deep Tech (464)
+    new Chart(genderCtx, {
         type: 'bar',
         data: {
-            labels,
-            datasets: [
-                {
-                    label: 'الهدف',
-                    data: [fm.target, iot.target, dt.target],
-                    backgroundColor: 'rgba(255,255,255,0.05)',
-                    borderColor: 'rgba(255,255,255,0.15)',
-                    borderWidth: 1.5, borderRadius: 7, borderSkipped: false
-                },
-                {
-                    label: 'المسجلون (فعلي)',
-                    data: [fm.registrations, iot.registrations, dt.registrations],
-                    backgroundColor: [
-                        'rgba(0,169,224,0.75)',
-                        'rgba(14,165,233,0.75)',
-                        'rgba(139,92,246,0.75)'
-                    ],
-                    borderColor: ['#00A9E0','#0ea5e9','#8b5cf6'],
-                    borderWidth: 2, borderRadius: 7, borderSkipped: false
-                }
-            ]
+            labels: ['Male', 'Female'],
+            datasets: [{
+                data: [totalMale, totalFemale],
+                backgroundColor: ['rgba(0, 169, 224, 0.75)', 'rgba(236, 72, 153, 0.75)'],
+                borderColor: ['#00A9E0', '#ec4899'],
+                borderWidth: 2, borderRadius: 7
+            }]
         },
         options: {
+            indexAxis: 'y',
             responsive: true, maintainAspectRatio: false,
             plugins: {
-                legend: { labels: { color:'#8099b8', font:{ family:'Cairo', size:12 } } },
-                tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${Number(ctx.parsed.y).toLocaleString('ar-EG')}` } }
+                legend: { display: false },
+                tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${Number(ctx.parsed.x).toLocaleString('en-US')} (${((ctx.parsed.x / (totalMale + totalFemale)) * 100).toFixed(1)}%)` } },
+                datalabels: {
+                    color: '#fff',
+                    font: { weight: 'bold', family: 'Cairo', size: 13 },
+                    formatter: (v, ctx) => {
+                        const total = ctx.chart.data.datasets[0].data.reduce((a, b) => a + b, 0);
+                        return ((v / total) * 100).toFixed(1) + '%';
+                    }
+                }
             },
             scales: {
-                x: { grid:{ color:'rgba(255,255,255,0.04)' }, ticks:{ color:'#8099b8', font:{ family:'Cairo' } } },
-                y: { grid:{ color:'rgba(255,255,255,0.04)' }, ticks:{ color:'#8099b8', font:{ family:'Cairo' } } }
+                x: { grid: { color: 'rgba(255,255,255,0.04)' }, ticks: { color: '#8099b8', font: { family: 'Cairo' } } },
+                y: { grid: { color: 'rgba(255,255,255,0.04)' }, ticks: { color: '#8099b8', font: { family: 'Cairo', size: 14 } } }
             }
-        }
+        },
+        plugins: [ChartDataLabels]
     });
 
     // --- Doughnut Chart: Distribution ---
@@ -938,7 +700,7 @@ function initCharts() {
             responsive: true, maintainAspectRatio: false, cutout: '66%',
             plugins: {
                 legend: { position:'bottom', labels:{ color:'#8099b8', font:{ family:'Cairo', size:12 }, padding:14 } },
-                tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${Number(ctx.parsed).toLocaleString('ar-EG')} مسجل` } },
+                tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${Number(ctx.parsed).toLocaleString('en-US')} registered` } },
                 datalabels: {
                     color:'#fff', font:{ weight:'bold', family:'Cairo', size:13 },
                     formatter: (v, ctx) => {
